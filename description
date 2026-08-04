@@ -1,0 +1,116 @@
+# Yuva Nirmana Vedika — Citizen Operating System
+
+Public website for Yuva Nirmana Vedika (YNV), a civic technology platform that
+connects citizens, professionals, researchers and government departments through
+evidence, transparency and constructive participation.
+
+**Think. Question. Transform.**
+
+Built from the YNV Product Vision & PRD (Executive Draft).
+
+---
+
+## Stack
+
+Static HTML, CSS and vanilla JavaScript. No build step, no dependencies, no
+framework. It deploys to GitHub Pages as-is and loads fast on low-bandwidth
+mobile connections, which matters for a district-level civic audience.
+
+```
+index.html                    All page sections
+assets/css/site.css           Design tokens and layout
+assets/js/site.js             Nav, scroll reveal, membership form
+assets/img/logo-mark.svg      Abstract interlocking mark
+.github/workflows/pages.yml   Auto-deploy to GitHub Pages on push to main
+```
+
+## Deploying to GitHub Pages
+
+1. Push this repository to `main`.
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment → Source**, choose **GitHub Actions**.
+
+The included workflow publishes the site on every push to `main`. The live URL
+will be:
+
+```
+https://ramichetty09.github.io/Yuva-Nirmana-Vedika-/
+```
+
+If you prefer not to use Actions, set **Source** to *Deploy from a branch →
+main → / (root)* instead. The `.nojekyll` file is present so the `assets/`
+folder is served correctly either way.
+
+---
+
+## Before going live — replace these placeholders
+
+These values are stand-ins and must be set to real ones.
+
+| What | Where |
+|---|---|
+| Email addresses (`contact@`, `partnerships@`, `research@`) | `index.html`, contact section and footer |
+| `CONFIG.FALLBACK_EMAIL` | `assets/js/site.js`, top of file |
+| `CONFIG.FORM_ENDPOINT` | `assets/js/site.js`, top of file |
+| Founder photo (currently initials "RM") | `index.html`, founder section |
+
+### Membership form
+
+`CONFIG.FORM_ENDPOINT` is empty by default. In that state the form validates
+input and then opens the visitor's email client with their details filled in —
+so registrations work from day one without any backend.
+
+Membership is free, so the form collects no payment details and the site makes
+no financial ask anywhere.
+
+To collect submissions properly, set `FORM_ENDPOINT` to any service that accepts
+a JSON `POST`:
+
+- **Formspree** — create a form, paste the `https://formspree.io/f/…` URL
+- **Google Apps Script** — a web app bound to a Google Sheet
+- **Your own API** — anything returning a 2xx status
+
+The payload is:
+
+```json
+{ "name", "mobile", "email", "district", "mandal", "contribution", "notes", "submittedAt" }
+```
+
+### Dashboard
+
+The local governance dashboard ships as a labelled shell showing the indicators
+it will publish, with every value as `—` and a status of *Not connected*. This
+is deliberate: a placeholder is more defensible than an invented figure on a
+platform whose entire proposition is verifiable data. Wire it to real sources
+before removing the "awaiting data sources" banner.
+
+---
+
+## Data protection
+
+The form collects names, mobile numbers and email addresses. Publish a privacy
+notice covering what you store, where, for how long and who can access it before
+you start collecting registrations at scale.
+
+If YNV later takes on any funding, the transparency section of the site commits
+publicly to a scheduled funds report — the accounting process behind that promise
+needs to exist before the promise goes live.
+
+---
+
+## Local preview
+
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000
+```
+
+## Accessibility and performance
+
+Semantic landmarks, skip link, labelled form fields, visible keyboard focus,
+`prefers-reduced-motion` respected, and an SVG hero diagram with a title and
+description for screen readers. Responsive from 320px up.
+
+## Licence
+
+Content © Yuva Nirmana Vedika. Reuse of the site code is permitted with attribution.

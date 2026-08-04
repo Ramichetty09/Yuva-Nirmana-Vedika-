@@ -1,0 +1,17 @@
+Build YNV Citizen Operating System website
+
+Static site built from the YNV Product Vision & PRD (Executive Draft).
+
+- All twelve PRD sections: hero, vision & mission, core principles, why YNV,
+  what we question, transparency framework, government collaboration, local
+  governance dashboard, innovation lab, research repository, membership,
+  founder and contact
+- Brand palette and positioning per the PRD (deep indigo, royal purple, teal);
+  abstract interlocking mark, no imagery from the excluded list
+- Hero bridge diagram showing citizens and government linked through the
+  platform's core modules
+- Membership open to all, free, with a validated registration form that works
+  with or without a backend endpoint
+- Dashboard ships as a labelled shell with no invented figures
+- No build step; GitHub Pages workflow included
+- Responsive, keyboard accessible, reduced-motion respected

@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yuva Nirmana Vedika — A Citizen Operating System for India</title>
+<meta name="description" content="Yuva Nirmana Vedika is a civic technology platform that connects citizens, professionals, researchers and government departments through evidence, transparency and constructive participation. Membership is open to every citizen, free of cost.">
+<meta name="theme-color" content="#1E1B4B">
+<link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yuva Nirmana Vedika — A Citizen Operating System for India">
+<meta property="og:description" content="Think. Question. Transform. A civic technology platform bridging citizens and government through evidence and transparency.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============================================================== nav -->
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#top">
+      <img src="assets/img/logo-mark.svg" alt="">
+      <span>
+        <span class="brand__name">Yuva Nirmana Vedika</span><br>
+        <span class="brand__tag">Think. Question. Transform.</span>
+      </span>
+    </a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <nav class="nav__links" id="navLinks" aria-label="Main">
+      <a href="#vision">Vision</a>
+      <a href="#why">Why YNV</a>
+      <a href="#transparency">Transparency</a>
+      <a href="#collaboration">Government</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#lab">Innovation</a>
+      <a href="#research">Research</a>
+      <a class="btn btn--primary" href="#join">Join YNV</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ============================================================= hero -->
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <span class="eyebrow">Civic infrastructure · India</span>
+      <h1>A citizen <em>operating system</em> for India.</h1>
+      <p class="hero__lede">Yuva Nirmana Vedika connects citizens, professionals, researchers and government departments on one evidence-driven platform — so public problems are documented, verified and solved, instead of argued about.</p>
+      <div class="hero__cta">
+        <a class="btn btn--onDark" href="#join">Become a member</a>
+        <a class="btn btn--onDarkGhost" href="#why">How it works</a>
+      </div>
+      <p class="hero__note">Not a political party. Not an NGO. Not a protest movement.</p>
+    </div>
+
+    <!-- Signature element: the bridge. Two banks, one span, evidence
+         moving in both directions. -->
+    <div>
+      <svg class="bridge" viewBox="0 0 560 400" role="img" aria-labelledby="bridgeTitle bridgeDesc">
+        <title id="bridgeTitle">How Yuva Nirmana Vedika connects citizens and government</title>
+        <desc id="bridgeDesc">Citizens on one side and government on the other, linked through a shared platform that handles evidence intake, verification, research, public dashboards and proposals.</desc>
+
+        <!-- citizens -->
+        <rect class="bridge__plate" x="6" y="108" width="132" height="184" rx="12"/>
+        <text class="bridge__label" x="22" y="134">Citizens</text>
+        <g class="bridge__sub">
+          <text x="22" y="160">Residents</text>
+          <text x="22" y="182">Students &amp; youth</text>
+          <text x="22" y="204">Professionals</text>
+          <text x="22" y="226">Researchers</text>
+          <text x="22" y="248">Local bodies</text>
+        </g>
+        <circle class="bridge__node" cx="22" cy="272" r="3"/>
+        <text class="bridge__sub" x="34" y="275">Ward level up</text>
+
+        <!-- kernel -->
+        <rect class="bridge__kernel" x="192" y="44" width="176" height="312" rx="14"/>
+        <text class="bridge__title" x="212" y="76">YNV Platform</text>
+        <text class="bridge__label" x="212" y="94" style="fill:rgba(255,255,255,0.5)">Core modules</text>
+        <g>
+          <rect class="bridge__plate" x="212" y="112" width="136" height="34" rx="8"/>
+          <text class="bridge__sub" x="226" y="133" style="fill:rgba(255,255,255,0.85)">Evidence intake</text>
+          <rect class="bridge__plate" x="212" y="156" width="136" height="34" rx="8"/>
+          <text class="bridge__sub" x="226" y="177" style="fill:rgba(255,255,255,0.85)">Verification</text>
+          <rect class="bridge__plate" x="212" y="200" width="136" height="34" rx="8"/>
+          <text class="bridge__sub" x="226" y="221" style="fill:rgba(255,255,255,0.85)">Research repository</text>
+          <rect class="bridge__plate" x="212" y="244" width="136" height="34" rx="8"/>
+          <text class="bridge__sub" x="226" y="265" style="fill:rgba(255,255,255,0.85)">Public dashboards</text>
+          <rect class="bridge__plate" x="212" y="288" width="136" height="34" rx="8"/>
+          <text class="bridge__sub" x="226" y="309" style="fill:rgba(255,255,255,0.85)">Solution proposals</text>
+        </g>
+
+        <!-- government -->
+        <rect class="bridge__plate" x="422" y="108" width="132" height="184" rx="12"/>
+        <text class="bridge__label" x="438" y="134">Government</text>
+        <g class="bridge__sub">
+          <text x="438" y="160">Departments</text>
+          <text x="438" y="182">District administration</text>
+          <text x="438" y="204">Municipalities</text>
+          <text x="438" y="226">Panchayats</text>
+          <text x="438" y="248">Public data offices</text>
+        </g>
+        <circle class="bridge__node" cx="438" cy="272" r="3"/>
+        <text class="bridge__sub" x="450" y="275">Policy level down</text>
+
+        <!-- connectors -->
+        <path class="bridge__wire" d="M138 170 H192"/>
+        <path class="bridge__flow" d="M138 170 H192"/>
+        <path class="bridge__wire" d="M138 232 H192"/>
+        <path class="bridge__flow bridge__flow--rev" d="M138 232 H192"/>
+        <path class="bridge__wire" d="M368 170 H422"/>
+        <path class="bridge__flow" d="M368 170 H422"/>
+        <path class="bridge__wire" d="M368 232 H422"/>
+        <path class="bridge__flow bridge__flow--rev" d="M368 232 H422"/>
+
+        <g style="font-size:5.6px;letter-spacing:0.02em" text-anchor="middle">
+          <text class="bridge__label" x="165" y="162">Issues</text>
+          <text class="bridge__label" x="165" y="224">Answers</text>
+          <text class="bridge__label" x="395" y="162">Fixes</text>
+          <text class="bridge__label" x="395" y="224">Data</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================== vision -->
+<section class="section section--alt" id="vision">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <span class="eyebrow">MOD.CORE</span>
+      <h2>Vision &amp; mission</h2>
+      <p class="lede">To build a citizen operating system that bridges citizens and government through knowledge, transparency, technology, constructive participation and measurable public impact.</p>
+    </div>
+    <div class="grid grid--3 reveal">
+      <article class="card card--accent">
+        <span class="card__id">MISSION.01</span>
+        <h3>Make public information usable</h3>
+        <p>Budgets, tenders, scheme rules and civic data exist — but rarely in a form a citizen can act on. YNV translates them into plain language, structured records and open dashboards.</p>
+      </article>
+      <article class="card card--accent">
+        <span class="card__id">MISSION.02</span>
+        <h3>Turn complaints into proposals</h3>
+        <p>A grievance ends at an office. A documented, costed proposal moves through one. We help citizens present problems with evidence and a workable option attached.</p>
+      </article>
+      <article class="card card--accent">
+        <span class="card__id">MISSION.03</span>
+        <h3>Measure what actually changed</h3>
+        <p>Every issue we take up gets a public trail: what was raised, what was answered, what was delivered, and what is still open. Including the ones where we were wrong.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================== principles -->
+<section class="section section--tight kernel">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <span class="eyebrow">KERNEL.PRINCIPLES</span>
+      <h2>Seven rules the platform runs on</h2>
+    </div>
+    <div class="kernel__list reveal">
+      <div class="kernel__item"><span>01</span><strong>Knowledge before opinion</strong></div>
+      <div class="kernel__item"><span>02</span><strong>Evidence before emotion</strong></div>
+      <div class="kernel__item"><span>03</span><strong>Solutions before criticism</strong></div>
+      <div class="kernel__item"><span>04</span><strong>Transparency before speculation</strong></div>
+      <div class="kernel__item"><span>05</span><strong>Constructive collaboration with government</strong></div>
+      <div class="kernel__item"><span>06</span><strong>Local governance at the core</strong></div>
+      <div class="kernel__item"><span>07</span><strong>Citizen participation with accountability</strong></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================== why -->
+<section class="section" id="why">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <span class="eyebrow">MOD.RATIONALE</span>
+      <h2>Why YNV exists</h2>
+      <p class="lede">Most civic energy in India is spent on outrage or on silence. Very little of it is spent on the middle path: finding out what is actually true, and then working with the system to fix it. That middle path is the entire product.</p>
+    </div>
+
+    <div class="stance reveal">
+      <div><b>A civic technology platform</b><small>Tools, data and method — built for citizens, local bodies and departments to use together.</small></div>
+      <div><b>Open to everyone</b><small>Any citizen, any district, any profession, any political preference. Membership is not an endorsement of anyone.</small></div>
+      <div class="no"><b>Not a political party</b><small>We contest no seat and support no candidate. We work with whoever holds office.</small></div>
+      <div class="no"><b>Not a protest movement</b><small>We do not organise agitations. We file evidence, publish findings and propose fixes.</small></div>
+    </div>
+
+    <div class="grid grid--3 reveal" style="margin-top:1.15rem">
+      <article class="card">
+        <span class="card__id">GAP.01</span>
+        <h3>Information exists, access doesn't</h3>
+        <p>Public data is scattered across portals, PDFs and departments. Finding one useful number can take a week. That cost keeps ordinary citizens out of governance.</p>
+      </article>
+      <article class="card">
+        <span class="card__id">GAP.02</span>
+        <h3>Expertise exists, no channel does</h3>
+        <p>India has engineers, doctors, planners, lawyers and economists who would give a weekend to a public problem — if there were a structured way to do it.</p>
+      </article>
+      <article class="card">
+        <span class="card__id">GAP.03</span>
+        <h3>Officials want workable options</h3>
+        <p>Departments are not short of complaints. They are short of well-researched, costed, implementable proposals from outside the system.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================= questions -->
+<section class="section section--alt" id="questions">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <span class="eyebrow">MOD.INQUIRY</span>
+      <h2>What we question</h2>
+      <p class="lede">We ask the same set of questions of every scheme, project and department — regardless of who introduced it or who runs it. The questions do not change with the government.</p>
+    </div>
+    <ul class="qlist reveal">
+      <li><span>Budget</span><div><strong>Was the money allocated, released and spent — and on what?</strong><p>Sanction to utilisation, traced line by line.</p></div></li>
+      <li><span>Delivery</span><div><strong>Did the work reach the ward, or only the report?</strong><p>Field verification against official completion records.</p></div></li>
+      <li><span>Data</span><div><strong>Is the published number reproducible from its source?</strong><p>Method, sample and definitions, not just the headline figure.</p></div></li>
+      <li><span>Process</span><div><strong>Was the tender, transfer or approval process followed as written?</strong><p>Rules as published, compared to rules as applied.</p></div></li>
+      <li><span>Outcome</span><div><strong>Did the intended result happen, or only the intended activity?</strong><p>Outputs are easy. Outcomes are the test.</p></div></li>
+      <li><span>Equity</span><div><strong>Who was left out, and was that a choice or an accident?</strong><p>Coverage by geography, income and community.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ====================================================== transparency -->
+<section class="section" id="transparency">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <span class="eyebrow">MOD.TRANSPARENCY</span>
+      <h2>The transparency framework</h2>
+      <p class="lede">An organisation that asks for transparency has to be the most transparent thing in the room. These four commitments are binding on YNV itself, published and auditable by any member.</p>
+    </div>
+    <div class="grid grid--2 reveal">
+      <article class="card">
+        <span class="card__id">T.01 — SOURCE</span>
+        <h3>Every claim carries its source</h3>
+        <p>No finding is published without the document, dataset or field record behind it, linked and dated. If a source cannot be shared, we say why.</p>
+      </article>
+      <article class="card">
+        <span class="card__id">T.02 — FUNDS</span>
+        <h3>Every rupee is accounted for in public</h3>
+        <p>Membership costs nothing. Whatever the platform does spend on tools, hosting and field work is reported on a fixed schedule, with categories and totals, open to any member.</p>
+      </article>
+      <article class="card">
+        <span class="card__id">T.03 — CORRECTIONS</span>
+        <h3>Mistakes stay on the record</h3>
+        <p>When we get something wrong, the correction is published alongside the original — not quietly edited out. The correction log is permanent and public.</p>
+      </article>
+      <article class="card">
+        <span class="card__id">T.04 — METHOD</span>
+        <h3>The method is open before the result</h3>
+        <p>How we sampled, measured and verified is published with the finding, so anyone — including the department concerned — can repeat the work and check it.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================================================== collaboration -->
+<section class="section section--alt" id="collaboration">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <span class="eyebrow">MOD.PARTNERSHIP</span>
+      <h2>How we work with government</h2>
+      <p class="lede">We take issues to the department before we take them to the public. This is a sequence, and we follow it in order — it is the difference between being useful and being noise.</p>
+    </div>
+    <div class="grid grid--2 reveal">
+      <article class="card card--accent">
+        <span class="card__id">STEP 01</span>
+        <h3>Document</h3>
+        <p>A citizen raises an issue with location, date and whatever evidence exists. It is logged as a structured record, not a message in a group.</p>
+      </article>
+      <article class="card card--accent">
+        <span class="card__id">STEP 02</span>
+        <h3>Verify</h3>
+        <p>Volunteers check it against official records and, where needed, in the field. Anything that fails verification is closed and marked as such.</p>
+      </article>
+      <article class="card card--accent">
+        <span class="card__id">STEP 03</span>
+        <h3>Propose</h3>
+        <p>The verified issue goes to the concerned office with a suggested fix, an indicative cost and the relevant precedent — addressed to the person who can act on it.</p>
+      </article>
+      <article class="card card--accent">
+        <span class="card__id">STEP 04</span>
+        <h3>Track</h3>
+        <p>Response, action and outcome are recorded on a public timeline. Departments that act well are named for it as readily as ones that do not respond.</p>
+      </article>
+    </div>
+    <p class="reveal" style="margin-top:1.6rem;color:var(--muted);max-width:70ch">
+      Departments, district administrations and local bodies can request a partnership workspace — a shared view of the issues, evidence and proposals in their jurisdiction, with no public posting until they have had a chance to respond.
+    </p>
+  </div>
+</section>
+
+<!-- ======================================================== dashboard -->
+<section class="section" id="dashboard">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <span class="eyebrow">MOD.DASHBOARD</span>
+      <h2>Local governance dashboard</h2>
+      <p class="lede">Governance is decided nationally and experienced locally. The dashboard reports at the level people actually live in — ward, mandal and district — starting in Andhra Pradesh and expanding as data partnerships are signed.</p>
+    </div>
+    <div class="dash reveal">
+      <div class="dash__bar">
+        <span class="dot" aria-hidden="true"></span>
+        <span>DASHBOARD PREVIEW — AWAITING DATA SOURCES</span>
+        <span class="spacer">v0.1 · pre-launch</span>
+      </div>
+      <div class="dash__grid">
+        <div class="tile"><h4>Issues logged</h4><div class="val">—</div><span class="status">Not connected</span></div>
+        <div class="tile"><h4>Verified &amp; open</h4><div class="val">—</div><span class="status">Not connected</span></div>
+        <div class="tile"><h4>Sent to departments</h4><div class="val">—</div><span class="status">Not connected</span></div>
+        <div class="tile"><h4>Resolved, field-checked</h4><div class="val">—</div><span class="status">Not connected</span></div>
+        <div class="tile"><h4>Median response time</h4><div class="val">—</div><span class="status">Not connected</span></div>
+        <div class="tile"><h4>Ward budget utilisation</h4><div class="val">—</div><span class="status">Awaiting source</span></div>
+        <div class="tile"><h4>Works completed vs sanctioned</h4><div class="val">—</div><span class="status">Awaiting source</span></div>
+        <div class="tile"><h4>Active volunteers by district</h4><div class="val">—</div><span class="status">Opens at launch</span></div>
+      </div>
+      <p class="dash__foot">These are the indicators the dashboard will publish. No figure is shown until it can be traced to a verifiable source — a placeholder is more honest than an invented number.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================== lab -->
+<section class="section section--alt" id="lab">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <span class="eyebrow">MOD.LAB</span>
+      <h2>Innovation lab</h2>
+      <p class="lede">A working group of engineers, designers, data scientists and domain specialists who build the tools the platform runs on — and the ones departments ask for.</p>
+    </div>
+    <div class="grid grid--3 reveal">
+      <article class="card">
+        <span class="card__id">LAB.TOOLS</span>
+        <h3>Civic tooling</h3>
+        <p>Document parsers for budget and tender PDFs, geotagged field-verification apps, and multilingual interfaces in Telugu and English so participation is not gated by language.</p>
+      </article>
+      <article class="card">
+        <span class="card__id">LAB.DATA</span>
+        <h3>Data engineering</h3>
+        <p>Clean, versioned datasets built from public sources, with the extraction code published alongside them so anyone can audit how a number was produced.</p>
+      </article>
+      <article class="card">
+        <span class="card__id">LAB.PILOTS</span>
+        <h3>Field pilots</h3>
+        <p>Small, measurable pilots run with a willing local body — one ward, one problem, one quarter — with results published whether or not they worked.</p>
+      </article>
+    </div>
+    <p class="reveal" style="margin-top:1.6rem;color:var(--muted);max-width:70ch">
+      Tools built in the lab are released under open licences. A solution that works in one mandal should not have to be rebuilt in the next one.
+    </p>
+  </div>
+</section>
+
+<!-- ========================================================= research -->
+<section class="section" id="research">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <span class="eyebrow">MOD.RESEARCH</span>
+      <h2>Research repository</h2>
+      <p class="lede">A permanent, citable public library of what has been studied, verified and learned — so that the next citizen asking the same question starts where the last one finished.</p>
+    </div>
+    <div class="grid grid--3 reveal">
+      <article class="card">
+        <span class="card__id">REPO.BRIEFS</span>
+        <h3>Policy briefs</h3>
+        <p>Short, sourced explainers on how a scheme is meant to work, who is eligible, what it costs, and where it is getting stuck in practice.</p>
+      </article>
+      <article class="card">
+        <span class="card__id">REPO.STUDIES</span>
+        <h3>Field studies</h3>
+        <p>Ward- and mandal-level studies with the full method, sample and raw data attached, so findings can be reproduced or challenged.</p>
+      </article>
+      <article class="card">
+        <span class="card__id">REPO.DATASETS</span>
+        <h3>Open datasets</h3>
+        <p>Structured data extracted from public records, versioned with a changelog, free to download and reuse with attribution.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================= join -->
+<section class="section join" id="join">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <span class="eyebrow">MOD.MEMBERSHIP</span>
+      <h2>Open to every citizen</h2>
+      <p class="lede join__lede">No fee, no tiers, no donor categories, no invitation needed. Any citizen of any district, profession or political preference can join — because a platform that asks government to be open to everyone has to be open to everyone first.</p>
+    </div>
+
+    <div class="join__grid">
+      <div class="reveal">
+        <div class="fee">
+          <div class="fee__amount"><b>Free</b><span>membership · always</span></div>
+          <p class="calc__note" style="margin-top:1rem">Membership costs nothing and never will. What it asks for instead is attention: a question worth checking, an hour of your expertise, a record verified in your ward.</p>
+
+          <h3 style="font-size:1rem;margin:1.6rem 0 0.2rem">What membership gives you</h3>
+          <ul class="fee__use">
+            <li><b>01</b><span>Raise an issue in your area and have it verified and tracked in public</span></li>
+            <li><b>02</b><span>Full access to the research repository, datasets and open tools</span></li>
+            <li><b>03</b><span>A district chapter to work with, and volunteers who know the local system</span></li>
+            <li><b>04</b><span>The right to audit our records, methods and corrections at any time</span></li>
+          </ul>
+
+          <h3 style="font-size:1rem;margin:1.8rem 0 0.2rem">What we ask in return</h3>
+          <ul class="fee__use">
+            <li><b>01</b><span>Bring evidence before opinion, and a proposal before a complaint</span></li>
+            <li><b>02</b><span>Accept a correction when the record does not support the claim</span></li>
+            <li><b>03</b><span>Keep the work non-partisan — we judge the office, not the party in it</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="form">
+          <h3>Register as a member</h3>
+          <p class="form__sub">Free, and open to any citizen. We will confirm by email and connect you to work in your district.</p>
+          <form id="memberForm" novalidate>
+            <div class="field">
+              <label for="fullName">Full name <span class="req">*</span></label>
+              <input type="text" id="fullName" name="fullName" autocomplete="name" required>
+            </div>
+            <div class="field field--row">
+              <div>
+                <label for="phone">Mobile number <span class="req">*</span></label>
+                <input type="tel" id="phone" name="phone" inputmode="numeric" autocomplete="tel" placeholder="10 digits" required>
+              </div>
+              <div>
+                <label for="email">Email <span class="req">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+              </div>
+            </div>
+            <div class="field field--row">
+              <div>
+                <label for="district">District <span class="req">*</span></label>
+                <input type="text" id="district" name="district" placeholder="e.g. Tirupati" required>
+              </div>
+              <div>
+                <label for="mandal">Mandal / ward</label>
+                <input type="text" id="mandal" name="mandal">
+              </div>
+            </div>
+            <div class="field">
+              <label for="contribution">How would you like to contribute?</label>
+              <select id="contribution" name="contribution">
+                <option value="">Select one</option>
+                <option>Field verification in my area</option>
+                <option>Research and policy analysis</option>
+                <option>Technology, data or design</option>
+                <option>Legal or regulatory expertise</option>
+                <option>Coordinating a district chapter</option>
+                <option>Member only, for now</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="notes">Anything you want us to know</label>
+              <textarea id="notes" name="notes" placeholder="Your background, or an issue in your area worth looking at."></textarea>
+            </div>
+            <label class="check">
+              <input type="checkbox" id="consent" name="consent" required>
+              <span>I have read what YNV is and is not, and I agree to be contacted about membership and civic work in my district.</span>
+            </label>
+            <button type="submit" class="btn btn--primary btn--wide">Register as a member</button>
+            <p class="form__status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================== founder -->
+<section class="section section--alt" id="founder">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <span class="eyebrow">MOD.FOUNDER</span>
+      <h2>From the founder</h2>
+    </div>
+    <div class="founder reveal">
+      <div class="founder__card">
+        <div class="founder__initials" aria-hidden="true">RM</div>
+        <b>Ramichetty Mahesh</b>
+        <span>Founder</span>
+      </div>
+      <div>
+        <blockquote class="quote">YNV exists to build trust between citizens and institutions by using evidence, technology and constructive participation to improve governance for everyone.</blockquote>
+        <p>Trust between citizens and institutions is not restored by louder arguments. It is restored by small, verifiable acts repeated in public — a question asked properly, an answer recorded honestly, a fix delivered and checked.</p>
+        <p>That work is slow and unglamorous, and no single person or office can do it alone. It needs many people contributing a little: an hour of expertise, a photograph from a ward, a dataset cleaned, an evening spent checking a record. This platform is simply the place where those small contributions add up to something a government can use and a citizen can verify.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================== contact -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <span class="eyebrow">MOD.CONTACT</span>
+      <h2>Get in touch</h2>
+      <p class="lede">For membership questions, partnership requests from departments and local bodies, media queries, or to flag an issue in your area.</p>
+    </div>
+    <div class="contact__grid reveal">
+      <div class="contact__item">
+        <b>General &amp; membership</b>
+        <a href="mailto:contact@yuvanirmanavedika.org">contact@yuvanirmanavedika.org</a>
+      </div>
+      <div class="contact__item">
+        <b>Government partnerships</b>
+        <a href="mailto:partnerships@yuvanirmanavedika.org">partnerships@yuvanirmanavedika.org</a>
+      </div>
+      <div class="contact__item">
+        <b>Research &amp; volunteering</b>
+        <a href="mailto:research@yuvanirmanavedika.org">research@yuvanirmanavedika.org</a>
+      </div>
+      <div class="contact__item">
+        <b>Based in</b>
+        <a href="#contact" aria-disabled="true">Andhra Pradesh, India</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =========================================================== footer -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <a class="brand" href="#top">
+        <img src="assets/img/logo-mark.svg" alt="">
+        <span>
+          <span class="brand__name">Yuva Nirmana Vedika</span><br>
+          <span class="brand__tag">Informed citizens. Better governance.</span>
+        </span>
+      </a>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#vision">Vision</a>
+        <a href="#transparency">Transparency</a>
+        <a href="#collaboration">Government</a>
+        <a href="#research">Research</a>
+        <a href="#join">Join</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> Yuva Nirmana Vedika. A civic technology platform — not a political party.</span>
+      <span>Think. Question. Transform.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>
